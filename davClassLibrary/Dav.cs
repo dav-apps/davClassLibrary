@@ -28,8 +28,8 @@ namespace davClassLibrary
         public static string DataPath { get; internal set; }
 
         public static string AccessToken { get; set; }
-        private const string ApiBaseUrlProduction = "https://dav-api-ax6gp.ondigitalocean.app";
-        private const string ApiBaseUrlDevelopment = "https://dav-api-staging-kb5tf.ondigitalocean.app";
+        private const string ApiBaseUrlProduction = "https://api.dav-apps.tech";
+        private const string ApiBaseUrlDevelopment = "https://api.staging.dav-apps.tech";
         private const string ApiBaseUrlTest = "http://localhost:4000";
         public static string ApiBaseUrl
         {
